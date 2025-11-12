@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 97%; /* #F8F8F8 - Off White */
+    --foreground: 0 0% 11%; /* #1B1B1B - Charcoal Black */
+
+    --card: 0 0% 97%; /* #F8F8F8 - Off White */
+    --card-foreground: 0 0% 11%; /* #1B1B1B - Charcoal Black */
+
+    --popover: 0 0% 97%; /* #F8F8F8 - Off White */
+    --popover-foreground: 0 0% 11%; /* #1B1B1B - Charcoal Black */
+
+    --primary: 255 52% 22%; /* #2C1C54 - Deep Violet */
+    --primary-foreground: 0 0% 97%; /* #F8F8F8 - Off White */
+
+    --secondary: 0 0% 90%; /* A light grey for secondary backgrounds */
+    --secondary-foreground: 0 0% 11%; /* #1B1B1B - Charcoal Black */
+
+    --muted: 0 0% 90%; /* A light grey */
+    --muted-foreground: 0 0% 40%; /* A medium grey for muted text */
+
+    --accent: 36 90% 55%; /* #F4A024 - Amber Orange */
+    --accent-foreground: 0 0% 97%; /* #F8F8F8 - Off White */
+
+    --destructive: 0 84.2% 60.2%; /* Keep default red */
+    --destructive-foreground: 0 0% 97%; /* Keep default white */
+
+    --border: 0 0% 80%; /* A light grey border */
+    --input: 0 0% 97%; /* #F8F8F8 - Off White */
+    --ring: 36 90% 55%; /* #F4A024 - Amber Orange */
+
+    /* Sidebar colors - adapted to new palette */
+    --sidebar-background: 255 52% 22%; /* Deep Violet */
+    --sidebar-foreground: 0 0% 97%; /* Off White */
+    --sidebar-primary: 36 90% 55%; /* Amber Orange */
+    --sidebar-primary-foreground: 0 0% 97%; /* Off White */
+    --sidebar-accent: 255 40% 30%; /* Slightly lighter Deep Violet */
+    --sidebar-accent-foreground: 0 0% 97%; /* Off White */
+    --sidebar-border: 255 45% 18%; /* Darker Deep Violet */
+    --sidebar-ring: 36 90% 55%;
+
+    /* New custom brand colors */
+    --brand-dark-purple: 255 60% 15%; /* A very deep, rich purple for backgrounds */
+  }
+
+  .dark {
+    --background: 0 0% 11%; /* #1B1B1B - Charcoal Black */
+    --foreground: 0 0% 97%; /* #F8F8F8 - Off White */
+
+    --card: 0 0% 15%; /* Slightly lighter than background for card contrast */
+    --card-foreground: 0 0% 97%; /* #F8F8F8 - Off White */
+
+    --popover: 0 0% 15%;
+    --popover-foreground: 0 0% 97%;
+
+    --primary: 255 52% 22%; /* #2C1C54 - Deep Violet */
+    --primary-foreground: 0 0% 97%; /* #F8F8F8 - Off White */
+
+    --secondary: 0 0% 20%; /* A darker grey for secondary backgrounds */
+    --secondary-foreground: 0 0% 97%; /* #F8F8F8 - Off White */
+
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 70%; /* A lighter grey for muted text */
+
+    --accent: 36 90% 55%; /* #F4A024 - Amber Orange */
+    --accent-foreground: 0 0% 97%; /* #F8F8F8 - Off White */
+
+    --destructive: 0 62.8% 30.6%; /* Keep default red */
+    --destructive-foreground: 0 0% 97%; /* Keep default white */
+
+    --border: 0 0% 25%; /* A dark grey border */
+    --input: 0 0% 15%;
+    --ring: 36 90% 55%; /* #F4A024 - Amber Orange */
+    
+    /* Sidebar colors - adapted to new palette */
+    --sidebar-background: 255 52% 22%; /* Deep Violet */
+    --sidebar-foreground: 0 0% 97%; /* Off White */
+    --sidebar-primary: 36 90% 55%; /* Amber Orange */
+    --sidebar-primary-foreground: 0 0% 97%; /* Off White */
+    --sidebar-accent: 255 40% 30%;
+    --sidebar-accent-foreground: 0 0% 97%;
+    --sidebar-border: 255 45% 18%;
+    --sidebar-ring: 36 90% 55%;
+
+    /* New custom brand colors */
+    --brand-dark-purple: 255 60% 15%; /* A very deep, rich purple for backgrounds */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}

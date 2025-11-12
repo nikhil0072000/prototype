@@ -1,0 +1,27 @@
+"use client";
+
+import React from "react";
+import { Navigate, Outlet } from "react-router-dom";
+import { useSession } from "@/context/SessionContext";
+import { Loader2 } from "lucide-react";
+
+const ProtectedRoute = () => {
+  const { session, isLoading } = useSession();
+
+  if (isLoading) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-background text-foreground">
+        <Loader2 className="h-8 w-8 animate-spin text-brand-accent" />
+        <span className="sr-only">Loading...</span>
+      </div>
+    );
+  }
+
+  if (!session) {
+    return <Navigate to="/login" replace />;
+  }
+
+  return <Outlet />;
+};
+
+export default ProtectedRoute;
